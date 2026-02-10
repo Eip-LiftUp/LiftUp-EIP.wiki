@@ -9,7 +9,7 @@
 
 ## Executive Summary
 
-LiftUp is a mobile fitness coaching application that processes sensitive health and personal data. This audit assesses compliance with data protection regulations (GDPR/RGPD), sector-specific requirements (health data regulations), and identifies critical security risks based on industry standards (OWASP Top 10).
+LiftUp is a mobile fitness coaching application that processes sensitive health and personal data. This audit assesses compliance with data protection regulations (GDPR/RGPD), sector-specific requirements (health data regulations), and identifies critical security risks based on industry standards (OWASP Top 10). [C2]
 
 **Key Findings:**
 - **High Risk**: Health data processing triggers GDPR special category requirements
