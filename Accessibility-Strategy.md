@@ -9,7 +9,7 @@
 
 ## Executive Summary
 
-LiftUp is committed to providing an inclusive fitness coaching experience accessible to all users, including persons with disabilities (PSH - Personnes en Situation de Handicap). This document outlines our accessibility strategy, compliance targets, and implementation guidelines to ensure the app is usable by people with visual, motor, auditory, and cognitive impairments.
+LiftUp is committed to providing an inclusive fitness coaching experience accessible to all users, including persons with disabilities (PSH - Personnes en Situation de Handicap). This document outlines our accessibility strategy, compliance targets, and implementation guidelines to ensure the app is usable by people with visual, motor, auditory, and cognitive impairments. [C1]
 
 **Key Commitments:**
 - **WCAG 2.1 Level AA compliance** (international standard)
