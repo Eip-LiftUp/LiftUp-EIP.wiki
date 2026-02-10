@@ -8,7 +8,7 @@
 
 ## Executive Summary
 
-This document defines **WHO** we are building LiftUp for and **WHAT** features we need to deliver. Through user research, we have identified three primary personas representing our target audience. Each persona's pain points have been translated into user stories, prioritized using the MoSCoW method to define our MVP (Minimum Viable Product) and future roadmap.
+This document defines **WHO** we are building LiftUp for and **WHAT** features we need to deliver. Through user research, we have identified three primary personas representing our target audience. Each persona's pain points have been translated into user stories, prioritized using the MoSCoW method to define our MVP (Minimum Viable Product) and future roadmap. [C3]
 
 **Our Approach:**
 1. Entry Point 1: Created user archetypes based on fitness community research
