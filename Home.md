@@ -1,6 +1,6 @@
-# LiftUp
+# LiftUp 🏋️
 
-## Project Overview
+## 🧭 Project Overview
 
 LiftUp is a mobile weight-training coaching application designed to adapt training and nutrition recommendations based on real-world performance data. It supports users across all experience levels, from beginners entering structured training to experienced lifters and coaches seeking adaptive programming and decision support.
 
@@ -10,7 +10,7 @@ LiftUp addresses a fundamental limitation of traditional fitness applications: s
 
 ---
 
-## Target Audience
+## 🎯 Target Audience
 
 LiftUp is built for:
 - Individual lifters, from beginners to advanced athletes
@@ -22,7 +22,7 @@ The platform is intentionally inclusive, supporting both self-guided training an
 
 ---
 
-## Scope and Positioning
+## 🧩 Scope and Positioning
 
 LiftUp is positioned as a solution to a practical training problem: the absence of intelligent, adaptive coaching systems that function reliably without constant manual input or connectivity.
 
@@ -35,7 +35,7 @@ LiftUp is designed to evolve incrementally, with functionality added as requirem
 
 ---
 
-## High-Level Goals
+## 🚀 High-Level Goals
 
 The primary goals of the LiftUp project are to:
 
@@ -47,7 +47,7 @@ The primary goals of the LiftUp project are to:
 
 ---
 
-## Core Features
+## 🛠 Core Features
 
 Key features of LiftUp include:
 - Personalized workout programming driven by performance feedback
@@ -59,7 +59,7 @@ Key features of LiftUp include:
 
 ---
 
-## Technology Overview
+## ⚙️ Technology Overview
 
 LiftUp is currently built using:
 - **Rust** as the core and primary technology
@@ -69,5 +69,3 @@ The Rust decision engine serves as the foundation of the system. Additional tech
 Architectural and implementation details are documented in subsequent sections of this wiki.
 
 ---
-
-
