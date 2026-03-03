@@ -9,7 +9,6 @@ Le projet **Lift Up** vise à développer une application capable de :
 - Suivre les performances utilisateur
 - Observer et analyser les mouvements sportifs via la caméra
 - Fournir des corrections automatiques grâce à l'IA
-- Fonctionner en mode offline-first
 
 ---
 
@@ -92,7 +91,6 @@ D’ici le prochain milestone (dans 12 jours), nous livrerons :
 - Corriger en temps réel les mouvements
 - Adapter dynamiquement les programmes
 - Fournir une analyse biomécanique avancée
-- Fonctionner entièrement offline
 
 ---
 
